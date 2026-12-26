@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "locateblock:block/locate_block"
+    }
+  }
+}
