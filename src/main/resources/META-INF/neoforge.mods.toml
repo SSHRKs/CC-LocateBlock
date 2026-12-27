@@ -32,8 +32,7 @@ license = "MIT"
     versionRange = "[1.114,)"
     ordering = "AFTER"
     side = "BOTH"
-
-# Sable необязателен: без него блок работает как раньше
+    
 [[dependencies.locateblock]]
     modId = "sable"
     type = "optional"
