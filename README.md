@@ -1,5 +1,4 @@
-## **[Modrinth](https://modrinth.com/mod/cc-locateblock)**
-- In moderation
+## **[Modrinth](https://modrinth.com/mod/cc-locateblock)** - In moderation
 
 # LocateBlock
 
