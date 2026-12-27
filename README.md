@@ -1,4 +1,4 @@
-### **(Modrinth)[https://modrinth.com/mod/cc-locateblock]**
+### **[Modrinth](https://modrinth.com/mod/cc-locateblock)**
 
 # LocateBlock
 
