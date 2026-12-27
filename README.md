@@ -1,3 +1,5 @@
+### **(Modrinth)[https://modrinth.com/mod/cc-locateblock]**
+
 # LocateBlock
 
 LocateBlock is a utility mod for Minecraft 1.21.1 that provides precise block position and orientation data in the real world.
