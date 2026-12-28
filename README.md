@@ -1,5 +1,4 @@
-## **[CurseForge](https://www.curseforge.com/minecraft/mc-mods/cc-locateblock)**
-## **[Modrinth](https://modrinth.com/mod/cc-locateblock)** - In moderation
+## **[CurseForge](https://www.curseforge.com/minecraft/mc-mods/cc-locateblock)**  |  **[Modrinth](https://modrinth.com/mod/cc-locateblock)** - In moderation
 
 # LocateBlock
 
